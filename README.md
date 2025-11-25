@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Atualmente trabalhando em WaSolution, uma api wrapper sobre a Evolution e a Wuzapi<br>🌱 Aprendendo C/C++ e Golang<br>👯 Sempre aberto para colaborar em projetos interessantes!<br>💬 Desenvolvedor na Meu Consig
+🔭 Atualmente trabalhando como Desenvolvedor de Software C++, e em jogos indies!<br>🌱 Aprendendo GameDev, C++ e Rust<br>👯 Sempre aberto para colaborar em projetos interessantes!<br>💬 Desenvolvedor na AltoQi
 
 
 ## 🌐 Socials:
