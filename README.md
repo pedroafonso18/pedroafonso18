@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Atualmente trabalhando como Desenvolvedor de Software C++, e em jogos indies!<br>🌱 Aprendendo GameDev, C++ e Rust<br>👯 Sempre aberto para colaborar em projetos interessantes!<br>💬 Desenvolvedor na AltoQi
+🔭 Atualmente trabalhando como Desenvolvedor de Software C++, e em jogos indies!<br>🌱 Melhorando meu C++ e aprendendo a contribuir para o linux kernel!<br>👯 Sempre aberto para colaborar em projetos interessantes!<br>💬 Desenvolvedor na AltoQi
 
 
 ## 🌐 Socials:
